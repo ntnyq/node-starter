@@ -54,15 +54,15 @@
     "husky": "^9.1.7",
     "nano-staged": "^1.0.2",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "tsdown": "^0.23.7",
-    "typescript": "^7.1.0-dev.20261129.1",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "tsdown": "^0.23.9",
+    "typescript": "^7.1.1-rc",
     "vitest": "^5.1.2"
   },
   "nano-staged": {
     "*.{js,ts,mjs,tsx}": "oxlint --fix --no-error-on-unmatched-pattern",
     "*": "oxfmt --no-error-on-unmatched-pattern"
   },
-  "packageManager": "pnpm@12.25.1"
+  "packageManager": "pnpm@12.28.0"
 }

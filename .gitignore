@@ -12,9 +12,18 @@ lib-cov
 *.tsbuildinfo
 
 **/.vitepress/cache
-
-**/.pnpm-store/**
+**/.vitepress/temp
 
 # pnpm
-.pnpm-debug.log*
-.pnpm-store
+**/.pnpm-store/**
+
+# vitest
+.vitest/
+
+# playwright
+test-results/
+playwright-report/
+.playwright-cli/
+output/
+
+.artifacts/

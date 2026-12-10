@@ -5,6 +5,8 @@
     "lib": ["DOM", "ES2023"],
     "module": "ESNext",
     "types": ["node"],
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
     "esModuleInterop": true,
     "skipLibCheck": true
   }
